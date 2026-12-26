@@ -1,0 +1,1 @@
+This repository contains all the certification projects I completed while studying HTML/CSS through FreeCodeCamp.org's Responsive Web design Web Design course. Such projects include a Survey Form, Tribute Page, Technical Documentation Page, Product Landing Page and a Personal Portofolio Webpage.
