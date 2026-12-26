@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Survey Form</title>
+    <link rel="stylesheet" href="ColorWorldStudiosSurveyForm.css" />
+  </head>
+  <body>
+<h1 id="title">Contact Color World Studios</h1>
+<p id="description">Have any question or suggestion? Send it here!</p>
+<form id="survey-form">
+  <fieldset>
+  <label id="name-label" for="name">Name:<br><input placeholder="Please enter your name"id="name" required></label><br>
+  <label id="email-label" for="email">Email:<br><input placeholder="Please enter your Email" type="email" id="email" required></label><br>
+  <label id="number-label"for="age">Age:(optional)<br><input placeholder="Age" type="number" id="number" min="1" max="1000000000"><label>
+    </fieldset>
+    <fieldset>
+      <label for="reason-for contact">Why have you decided to contact us?<br>  <input type="radio" name="reason-for-contact" value="red" required>I have a question
+<br>
+  <input type="radio" name="reason-for-contact" value="red">I have a suggestion
+<br>
+  <input type="radio" name="reason-for-contact" value="red">I want to report an error/glitch
+<br>
+  <input type="radio" name="reason-for-contact" value="red">other
+<br>
+         </fieldset>
+<fieldset>
+  <label for="dropdown">How did you hear about us?</label><br>
+  <select id="dropdown" required name="dropdown">
+    <option value="">(select one)</option>
+    <option value="1">From a friend/family</option>
+    <option value="2">From a video game</option>
+    <option value="3">From our website</option>
+    <option value="4">Other</option>
+  </select>
+</fieldset>
+<fieldset>
+        <label>Please check all that apply:<br><input type="checkbox" name="all-that-apply" value="website-issue">Website issue</label><br>
+        <label><input type="checkbox" name="all-that-apply" value="techinical-bug">Techinical bug</label><br>
+        <label><input type="checkbox" name="all-that-apply" value="game-feedback">Feedback on a game</label><br>
+        <label><input type="checkbox" name="all-that-apply" value="feature-request">Request a new feature</label><br>
+        <label><input type="checkbox" name="all-that-apply" value="general-support">General support inquiry</label>
+      </fieldset>
+  </fieldset>
+           </fieldset>
+         <fieldset>
+           <label for="bio">Send your message here:
+          <br><textarea id="message" name="message" rows="3" cols="30" placeholder="Enter your answer here..."></textarea>
+        </label>
+           </fieldset>
+           <br>
+           <input id="submit" type="submit" value="Submit">
+</form>
+</body>
+</html>
