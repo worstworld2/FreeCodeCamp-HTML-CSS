@@ -1,0 +1,109 @@
+body {
+  background-color: #eee;
+  margin: 0;
+  font-family: sans-serif;
+}
+
+#header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 97%;
+  background: #eee;
+  border-bottom: 1px solid #ccc;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+}
+
+#header-img {
+  width: 50px;
+  height: auto;
+  margin-right: 10px;
+}
+
+.site-title {
+  font-size: 1.4rem;
+  margin: 0;
+}
+
+#nav-bar {
+  display: flex;
+  gap: 20px;
+}
+
+#nav-bar a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+
+#nav-bar a:hover {
+  text-decoration: underline;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.header-class {
+    text-align: center;
+}
+
+.feature-icon {
+    font-size: 2.5rem;
+    color: orange;
+}
+
+.style-feature-div {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.feature-div {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    max-width: 800px;
+}
+
+.play-now-image {
+    width: 100px;
+    height: auto;
+}
+
+.style-pxp-button {
+    background-color: #FFD700; /* Golden Yellow */
+    color: black;
+    padding: 10px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(82, 84, 6, 0.1);
+}
+
+footer {
+  margin-top: 10px;
+  padding: 10px;
+  text-align: center;
+}
+
+@media screen {
+    body {
+        background-color: #eee;
+    }
+}
+
+.h-elements {
+    font-size: 2rem; 
+    margin-bottom: 30px;
+}
