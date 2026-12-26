@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Technical Documentation Page</title>
+        <link rel="stylesheet" href="technicaldocumentationpage.css">
+    </head>
+    <body>
+          <nav id="navbar"> 
+    <header>Python Documentation</header> 
+    <ul>
+      <li><a class="nav-link" href="#Introduction">Introduction</a></li>
+      <li><a class="nav-link" href="#What_You_Should_Already_Know">What You Should Already Know</a></li>
+      <li><a class="nav-link" href="#How_Python_Is_Different">How Python Is Different</a></li>
+      <li><a class="nav-link" href="#Working_with_Information">Working with Information</a></li>
+      <li><a class="nav-link" href="#Making_Decisions">Making Decisions</a></li>
+      <li><a class="nav-link" href="#Repeating_Actions">Repeating Actions</a></li>
+      <li><a class="nav-link" href="#Creating_Reusable_Instructions">Creating Reusable Instructions</a></li>
+      <li><a class="nav-link" href="#Where_Values_Can_Be_Used">Where Values Can Be Used</a></li>
+      <li><a class="nav-link" href="#Values_That_Should_Not_Change">Values That Should Not Change</a></li>
+      <li><a class="nav-link"href="#Final_Thoughts">Final Thoughts</a></li>
+    </ul>
+  </nav>
+          <main id="main-doc">
+          <section id="Introduction" class="main-section">
+            <header>Introduction</header>
+            <p>
+            Python is a modern, high-level programming language that is widely used for building websites, analyzing data, creating artificial intelligence applications, and automating tasks. It is known for being easy to read and understand, making it a good choice for people who are new to programming, as well as professionals working on complex projects.
+            </p>
+            <p>
+            Python works on many operating systems, including Windows, Mac, and Linux. It supports different styles of programming, such as step-by-step instructions, organizing code around reusable blocks, or writing short, focused expressions.
+            </p>
+        </section>
+
+        <section id="What_You_Should_Already_Know" class="main-section">
+          <header>What You Should Already Know</header>
+          <h7>Before learning Python, it helps to understand a few general ideas:</h7>
+          <ul>
+            <li>What a computer program is and what it means to write one</li>
+            <li>How to use basic tools like a text editor or the command line</li>
+            <li>How websites or other programs might work behind the scenes</li>
+            <li>If you've used another language before, that will make things easier, but it's not required</li>
+          </ul>
+          </section>
+
+          <section id="How_Python_Is_Different" class="main-section">
+          <header>How Python Is Different</header>
+          <p>
+            Unlike some other languages that need to be compiled before running, Python code is executed directly. You can write instructions and see results immediately. You don’t have to tell the computer what type of data you’re working with ahead of time — Python figures it out for you.
+          </p>
+          <p>
+            Python uses spaces and indentation to organize code instead of special symbols like braces. This makes the code look cleaner and easier to follow.
+          </p>
+          <p>
+            For example, to show a message on the screen, you can write:
+          </p>
+          <code>
+            print("Hello, world!")<br>
+            <br>
+          </code>
+          </section>
+
+          <section id="Working_with_Information" class="main-section">
+          <header>Working with Information</header>
+          <p>
+            In Python, you store information using names. You just assign a name to a value, and Python keeps track of it. You don’t need to explain what kind of value it is — Python can tell whether it’s a number, some text, or something else.
+          </p>
+          <p>
+            For example, assigning a number to a variable looks like this:
+          </p>
+          <code>
+            score = 100<br>
+            <br>
+          </code>
+          <h7>Some examples of the types of data Python understands include:</h7>
+          <ul>
+            <li>Whole numbers and decimal numbers</li>
+            <li>Pieces of text</li>
+            <li>True-or-false values</li>
+            <li>Lists of items</li>
+            <li>Collections of related information</li>
+            <li>Sets of unique things</li>
+            <li>An empty or unknown value</li>
+          </ul>
+          </section>
+
+          <section id="Making_Decisions" class="main-section">
+          <header>Making Decisions</header>
+          <p>
+            Python can make decisions based on whether something is true or not. If one condition is met, it will do one thing. If not, it can do something else instead. You can also give it multiple conditions to check, and it will pick the first one that applies.
+          </p>
+          <p>
+            Here’s a simple example:
+          </p>
+          <code>
+            if age >= 18:<br>
+    print("Access granted.")<br>
+else:<br>
+    print("Access denied.")<br>
+    <br>
+          </code>
+          </section>
+          <section id="Repeating_Actions" class="main-section">
+          <header>Repeating Actions</header>
+          <p>
+            You can ask Python to repeat a task multiple times. One way is to tell it to keep doing something until a certain condition is no longer true. Another way is to go through a series of items, one at a time, and do something with each of them.
+          </p>
+          <p>
+            You can also stop the repetition early if needed, or skip over a certain step and continue with the next one.
+          </p>
+          <p>
+            For instance:
+          </p>
+          <code>
+            while tasks_remaining > 0:<br>
+    print("Working...")<br>
+    tasks_remaining -= 1<br>
+          </code>
+          <p>
+            This will repeat the task as long as there are still items to work on.
+          </p>
+          </section>
+          <section id="Creating_Reusable_Instructions" class="main-section">
+          <header>Creating Reusable Instructions</header>
+          <p>
+            In Python, you can group a set of steps together and give them a name. Then, whenever you want to do those steps again, you can simply use that name. These grouped steps can take input and give back results.
+          </p>
+          <p>
+            You can make these blocks of instructions as flexible as you like — for example, by giving them optional values or allowing them to handle different numbers of inputs.
+          </p>
+          <p>
+            Here's how you define a simple function in Python:
+          </p>
+          <code>
+            def greet(name):<br>
+    print("Hello", name)<br>
+    <br>
+          </code>
+          <p>
+            You can then use it like this:
+          </p>
+          <code>
+            greet("Alice")<br>
+            <br>
+          </code>
+          </section>
+          <section id="Where_Values_Can_Be_Used" class="main-section">
+          <header>Where Values Can Be Used</header>
+          <p>
+            When you assign a value outside of a group of instructions, it can be used anywhere in your program. If you assign it inside a group, it can only be used there. Python keeps track of where each value belongs and how long it should exist.
+          </p>
+          <p>
+            If you really need to change a value that was created outside, there are ways to do it, but it’s generally a good idea to avoid that unless necessary.
+          </p>
+          </section>
+          <section id="Values_That_Should_Not_Change" class="main-section">
+          <header>Values That Should Not Change</header>
+          <p>
+            Although Python doesn’t have a built-in way to stop values from changing, programmers use all capital letters to signal that something is meant to stay the same. This is just a habit — the language won’t stop you from changing it, but other people reading your code will understand that it's not supposed to be altered.
+          </p>
+          <p>
+            For example:
+          </p>
+          <code>
+            PI = 3.14159<br>
+          </code>
+          <p>
+                This won’t stop someone from changing PI, but it communicates that it’s not supposed to be changed.
+            </p>
+          </section>
+          <section id="Final_Thoughts" class="main-section">
+          <header>Final Thoughts</header>
+          <p>
+            Python is a flexible and readable language that works well for many kinds of projects. It doesn’t require much setup, and it’s forgiving when learning. By understanding how Python stores information, makes decisions, repeats steps, and organizes instructions, you can begin building useful programs with confidence.
+          </p>
+          </section>
+      </main>
+    </body>
+</html>
